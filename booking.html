@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Request an appointment at ELITE BARBER.">
+    <title>Book an Appointment | ELITE BARBER</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="booking.css">
+</head>
+<body class="booking-page">
+    <header class="booking-header">
+        <a class="booking-brand" href="index.html" aria-label="ELITE BARBER home">
+            <span class="booking-monogram">EB</span>
+            <span class="booking-brand-name">ELITE<small>BARBER</small></span>
+        </a>
+        <nav class="booking-nav" aria-label="Booking navigation">
+            <a href="index.html">HOME</a>
+            <a href="styles.html">HAIRSTYLES</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="booking-hero">
+            <span class="booking-kicker">THE NEXT STEP</span>
+            <h1>MAKE IT <em>YOURS.</em></h1>
+            <p>Choose your service and preferred time. We'll confirm availability with you on WhatsApp.</p>
+        </section>
+
+        <section class="booking-layout" aria-label="Appointment request form">
+            <aside class="booking-side-note">
+                <span class="booking-kicker">ELITE EXPERIENCE</span>
+                <h2>Your look.<br><em>Your appointment.</em></h2>
+                <p>Share the details below and send your request directly to ELITE BARBER on WhatsApp.</p>
+                <div class="booking-side-line"></div>
+                <p class="booking-small-note">Please remember: your appointment is confirmed only after the barber replies and confirms the date and time.</p>
+            </aside>
+
+            <div class="booking-form-card">
+                <div class="booking-form-heading">
+                    <span class="booking-kicker">APPOINTMENT DETAILS</span>
+                    <h2>BOOK YOUR VISIT</h2>
+                </div>
+
+                <form id="bookingForm" novalidate>
+                    <div class="booking-field">
+                        <label for="customerName">YOUR NAME</label>
+                        <input id="customerName" name="customerName" type="text" maxlength="60" placeholder="Enter your name" autocomplete="name" required>
+                    </div>
+
+                    <div class="booking-field">
+                        <label for="serviceChoice">CHOOSE A SERVICE</label>
+                        <select id="serviceChoice" name="serviceChoice" required>
+                            <option value="">Select a service</option>
+                            <option value="Haircut">Haircut</option>
+                            <option value="Haircut + Beard Trim">Haircut + Beard Trim</option>
+                            <option value="Haircut + Hair Design">Haircut + Hair Design</option>
+                            <option value="Consultation / Not sure yet">Consultation / Not sure yet</option>
+                        </select>
+                    </div>
+
+                    <div class="booking-field">
+                        <label for="selectedStyle">SELECTED HAIRSTYLE</label>
+                        <select id="selectedStyle" name="selectedStyle">
+                            <option value="Not selected">Not selected — ask the barber</option>
+                            <option value="Curly Low Taper">Curly Low Taper</option>
+                            <option value="Curly Taper Double Line">Curly Taper · Double Line</option>
+                            <option value="Highlighted Curly Fade">Highlighted Curly Fade</option>
+                            <option value="Curly Fade Back Design">Curly Fade · Back Design</option>
+                            <option value="Another style / bring a reference">Another style / bring a reference</option>
+                        </select>
+                        <small class="field-help">The hairstyle you selected on the previous page will appear here automatically.</small>
+                    </div>
+
+                    <div class="booking-fields-row">
+                        <div class="booking-field">
+                            <label for="bookingDate">PREFERRED DATE</label>
+                            <input id="bookingDate" name="bookingDate" type="date" required>
+                        </div>
+                        <div class="booking-field">
+                            <label for="bookingTime">PREFERRED TIME</label>
+                            <input id="bookingTime" name="bookingTime" type="time" required>
+                        </div>
+                    </div>
+
+                    <div class="booking-field">
+                        <label for="bookingNotes">EXTRA NOTES <span>(OPTIONAL)</span></label>
+                        <textarea id="bookingNotes" name="bookingNotes" rows="4" maxlength="500" placeholder="Tell us anything else the barber should know..."></textarea>
+                    </div>
+
+                    <p class="booking-error" id="bookingError" role="alert" aria-live="polite"></p>
+                    <button class="booking-submit" type="submit">PREPARE WHATSAPP REQUEST <span>↗</span></button>
+                    <p class="booking-privacy-note">This demo does not store your details. The information is placed in a WhatsApp message for you to review and send.</p>
+                </form>
+
+                <div class="booking-result" id="bookingResult" hidden aria-live="polite">
+                    <span class="result-mark">✓</span>
+                    <h3>YOUR REQUEST IS READY</h3>
+                    <p>Open WhatsApp and press <strong>Send</strong> to send your appointment request. Then return here to view the thank-you page.</p>
+                    <a class="whatsapp-button" id="whatsappLink" href="#" target="_blank" rel="noopener">OPEN WHATSAPP <span>↗</span></a>
+                    <a class="sent-button" href="thanks.html">I SENT MY WHATSAPP MESSAGE →</a>
+                    <button class="edit-request" id="editRequest" type="button">EDIT MY DETAILS</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="booking-footer">
+        <a class="booking-brand" href="index.html">
+            <span class="booking-monogram">EB</span>
+            <span class="booking-brand-name">ELITE<small>BARBER</small></span>
+        </a>
+        <p>YOUR STYLE. YOUR SIGNATURE.</p>
+        <span>© 2026 ELITE BARBER</span>
+    </footer>
+
+    <script src="booking.js"></script>
+</body>
+</html>
