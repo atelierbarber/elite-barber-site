@@ -1,8 +1,8 @@
 /* ELITE BARBER - BOOKING PAGE */
 
-// Replace this placeholder with the salon's real WhatsApp number.
-// Use country code only: no + sign, spaces, or dashes.
-const WHATSAPP_NUMBER = "212600000000";
+// WhatsApp is intentionally disabled until the salon's real number is added.
+// Later, enter the country code and number only: no + sign, spaces, or dashes.
+const WHATSAPP_NUMBER = "";
 
 const form = document.getElementById("bookingForm");
 const nameInput = document.getElementById("customerName");

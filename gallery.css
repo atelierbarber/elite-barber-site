@@ -44,7 +44,7 @@
 .gallery-hero { min-height: 485px; position: relative; display: flex; align-items: center; overflow: hidden; background: #101010; }
 .gallery-hero-photo {
     position: absolute; inset: 0;
-    background: url('images/curly-low-taper.webp') center 38% / cover no-repeat;
+    background: url('curly-low-taper.webp') center 38% / cover no-repeat;
     filter: saturate(.78);
     transform: scale(1.015);
 }
