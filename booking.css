@@ -1,4 +1,4 @@
-/* ELITE BARBER - BOOKING AND THANK-YOU PAGES */
+/* ATELIER BARBER - BOOKING AND THANK-YOU PAGES */
 :root {
     --book-gold: #d6b45a;
     --book-bg: #090909;
@@ -88,7 +88,7 @@ body.booking-page {
 .booking-field input[type="date"], .booking-field input[type="time"] { color-scheme: dark; }
 .field-help { color: #827d72; font-size: 9px; line-height: 1.6; }
 .booking-fields-row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
-.booking-submit, .whatsapp-button {
+.booking-submit {
     width: 100%; min-height: 50px; padding: 15px 18px;
     display: flex; align-items: center; justify-content: space-between; gap: 15px;
     border: 1px solid var(--book-gold); border-radius: 0;
@@ -96,8 +96,8 @@ body.booking-page {
     font: 800 9px 'Montserrat', sans-serif; letter-spacing: 1.4px;
     cursor: pointer; transition: .22s;
 }
-.booking-submit:hover, .whatsapp-button:hover { background: #f0d58c; border-color: #f0d58c; transform: translateY(-2px); }
-.booking-submit span, .whatsapp-button span { font-size: 17px; }
+.booking-submit:hover { background: #f0d58c; border-color: #f0d58c; transform: translateY(-2px); }
+.booking-submit span { font-size: 17px; }
 .booking-privacy-note { margin: 14px 0 0; color: #817d73; font-size: 9px; line-height: 1.8; text-align: center; }
 .booking-error { min-height: 0; margin: 0 0 12px; color: #f0a39a; font-size: 11px; line-height: 1.6; }
 .booking-error:empty { display: none; }
@@ -108,7 +108,7 @@ body.booking-page {
 .booking-result h3 { margin: 0 0 10px; font: 600 19px 'Cinzel', serif; }
 .booking-result p { color: var(--book-muted); font-size: 10px; line-height: 1.9; }
 .booking-result p strong { color: var(--book-text); }
-.whatsapp-button { margin-top: 20px; justify-content: center; }
+
 .sent-button { display: block; margin: 18px 0 0; color: var(--book-gold); font-size: 9px; font-weight: 700; letter-spacing: 1px; }
 .edit-request { margin-top: 18px; padding: 0; border: 0; background: none; color: #8e897e; font: 700 8px 'Montserrat', sans-serif; letter-spacing: 1.3px; cursor: pointer; }
 .edit-request:hover { color: white; }
@@ -173,7 +173,10 @@ body.booking-page[data-language="ar"] .thanks-card { direction: rtl; text-align:
 body.booking-page[data-language="ar"] .booking-field input,
 body.booking-page[data-language="ar"] .booking-field select,
 body.booking-page[data-language="ar"] .booking-field textarea { text-align: right; font-family: 'Cairo',sans-serif; }
-body.booking-page[data-language="ar"] .booking-submit,
-body.booking-page[data-language="ar"] .whatsapp-button { font-family: 'Cairo',sans-serif; letter-spacing: 0; }
+body.booking-page[data-language="ar"] .booking-submit { font-family: 'Cairo',sans-serif; letter-spacing: 0; }
 body.booking-page[data-language="ar"] .thanks-card,
 body.booking-page[data-language="ar"] .thanks-actions { text-align: center; }
+
+/* Appointment preview summary */
+.booking-summary { white-space: pre-line; text-align: left; padding: 14px 16px; margin: 15px 0; border: 1px solid rgba(214,180,90,.22); background: #10100e; line-height: 2; }
+body.booking-page[data-language="ar"] .booking-summary { text-align: right; direction: rtl; }

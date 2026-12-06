@@ -1,31 +1,20 @@
-MOBILE BARBER - VERSION MULTILINGUE
+ATELIER BARBER - VERSION MULTILINGUE
 
-Cette version remplace les pages actuelles par une version disponible en :
+Cette version affiche le nom ATELIER BARBER et propose :
 - English
 - العربية
 - Français
 
-Nom affiché : MOBILE BARBER / حلاق متنقل / BARBIER À DOMICILE
+Le numéro de téléphone et l'intégration WhatsApp ont été retirés.
+Le formulaire de rendez-vous affiche uniquement un aperçu local : il n'envoie ni ne stocke de demande et ne confirme aucun rendez-vous.
 
-FICHIERS À COPIER DANS MyFirstWebsite :
-- index.html
-- styles.html
-- booking.html
-- thanks.html
-- style.css
-- gallery.css
-- booking.css
-- script.js
-- booking.js
-- language.js (nouveau fichier)
+FICHIERS DU SITE :
+- index.html, styles.html, booking.html, thanks.html
+- style.css, gallery.css, booking.css
+- script.js, booking.js, language.js
 - les 4 images .webp
 
-Important :
-1. Copier tous les fichiers ci-dessus directement dans le dossier principal MyFirstWebsite.
-2. Garder les 4 images .webp au même niveau que index.html (pas dans un sous-dossier images).
-3. Garder également le fichier Google Search Console google4e3b978696ce3e0b.html déjà présent dans le projet; il n'est pas remplacé par cette archive.
-4. Garder .nojekyll si ce fichier existe déjà.
-5. Le numéro WhatsApp du salon est configuré au format international : 212713838977 (à partir du numéro local 0713838977).
-6. Après test local, téléverser les fichiers mis à jour sur GitHub et faire Commit changes.
+Garder les 4 images .webp dans le même dossier que index.html.
+Conserver le fichier Google Search Console google4e3b978696ce3e0b.html et .nojekyll s'ils existent déjà dans votre projet.
 
-Le sélecteur de langue conserve le choix entre les pages. La langue par défaut est English.
+Pour réactiver l'envoi des demandes en ligne, ajouter ultérieurement un moyen de contact réel ou un service de formulaire.

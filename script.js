@@ -1,4 +1,4 @@
-/* MOBILE BARBER - STYLE FILTERS */
+/* ATELIER BARBER - STYLE FILTERS */
 (() => {
   const filterButtons = document.querySelectorAll('.style-filter');
   const cards = document.querySelectorAll('.gallery-card');
