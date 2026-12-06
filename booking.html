@@ -1,43 +1,267 @@
+```html
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Request an appointment at ATELIER BARBER for modern haircuts and grooming.">
+  <meta name="theme-color" content="#080808">
+
   <title>Book an Appointment | ATELIER BARBER</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Website Icon -->
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="shortcut icon" type="image/png" href="favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Cinzel:wght@500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
   <link rel="stylesheet" href="booking.css">
 </head>
+
 <body class="booking-page">
+
   <header class="booking-header">
-    <a class="booking-brand" href="index.html" aria-label="ATELIER BARBER home"><span class="booking-monogram">AB</span><span class="booking-brand-name" data-brand>ATELIER<small>BARBER</small></span></a>
-    <nav class="booking-nav"><a href="index.html" data-i18n="navHome">HOME</a><a href="styles.html" data-i18n="navStyles">STYLES</a></nav>
-    <label class="language-wrap"><span class="sr-only" data-i18n="languageLabel">Language</span><select class="language-select" aria-label="Select language"><option value="en">English</option><option value="ar">العربية</option><option value="fr">Français</option></select></label>
+
+    <a class="booking-brand" href="index.html" aria-label="ATELIER BARBER home">
+      <span class="booking-monogram">AB</span>
+      <span class="booking-brand-name" data-brand>ATELIER<small>BARBER</small></span>
+    </a>
+
+    <nav class="booking-nav">
+      <a href="index.html" data-i18n="navHome">HOME</a>
+      <a href="styles.html" data-i18n="navStyles">STYLES</a>
+    </nav>
+
+    <label class="language-wrap">
+      <span class="sr-only" data-i18n="languageLabel">Language</span>
+      <select class="language-select" aria-label="Select language">
+        <option value="en">English</option>
+        <option value="ar">العربية</option>
+        <option value="fr">Français</option>
+      </select>
+    </label>
+
   </header>
+
   <main>
-    <section class="booking-hero"><span class="booking-kicker" data-i18n="bookingKicker">THE NEXT STEP</span><h1 data-i18n-html="bookingTitle">BOOK AN <em>APPOINTMENT.</em></h1><p data-i18n="bookingIntro">Choose your service and preferred time. The salon will confirm appointment availability with you.</p></section>
-    <section class="booking-layout" aria-label="Appointment request form">
-      <aside class="booking-side-note"><span class="booking-kicker" data-i18n="salonExperience">THE ATELIER BARBER EXPERIENCE</span><h2 data-i18n-html="bookingSideTitle">YOUR LOOK.<br><em>YOUR MOMENT.</em></h2><p data-i18n="bookingSideText">Share your preferred appointment details and the style you have in mind.</p><div class="booking-side-line"></div><p class="booking-small-note" data-i18n="bookingConfirmNote">Your appointment is confirmed only after the salon replies and confirms the date and time.</p></aside>
-      <div class="booking-form-card">
-        <div class="booking-form-heading"><span class="booking-kicker" data-i18n="appointmentDetails">APPOINTMENT DETAILS</span><h2 data-i18n="requestVisit">REQUEST AN APPOINTMENT</h2></div>
-        <form id="bookingForm" novalidate>
-          <div class="booking-field"><label for="customerName" data-i18n="nameLabel">YOUR NAME</label><input id="customerName" name="customerName" type="text" maxlength="60" placeholder="Enter your name" autocomplete="name" required data-i18n-placeholder="namePlaceholder"></div>
-          <div class="booking-field"><label for="serviceChoice" data-i18n="serviceLabel">CHOOSE A SERVICE</label><select id="serviceChoice" name="serviceChoice" required><option value="" data-i18n="servicePlaceholder">Select a service</option><option value="Haircut" data-i18n="serviceHaircut">Haircut</option><option value="Haircut + Beard Trim" data-i18n="serviceBeard">Haircut + Beard Trim</option><option value="Haircut + Hair Design" data-i18n="serviceDesign">Haircut + Hair Design</option><option value="Consultation / Not sure yet" data-i18n="serviceConsult">Consultation / Not sure yet</option></select></div>
-          <div class="booking-field"><label for="selectedStyle" data-i18n="styleLabel">SELECTED HAIRSTYLE</label><select id="selectedStyle" name="selectedStyle"><option value="Not selected" data-i18n="styleNone">Not selected — ask the barber</option><option value="Curly Low Taper">Curly Low Taper</option><option value="Curly Taper Double Line">Curly Taper · Double Line</option><option value="Highlighted Curly Fade">Highlighted Curly Fade</option><option value="Curly Fade Back Design">Curly Fade · Back Design</option><option value="Another style / bring a reference" data-i18n="styleOther">Another style / bring a reference</option></select><small class="field-help" data-i18n="styleHelp">The hairstyle you selected on the previous page will appear here automatically.</small></div>
-          <div class="booking-fields-row">
-            <div class="booking-field"><label for="bookingDate" data-i18n="dateLabel">PREFERRED DATE</label><input id="bookingDate" name="bookingDate" type="date" required></div>
-            <div class="booking-field"><label for="bookingTime" data-i18n="timeLabel">PREFERRED TIME</label><input id="bookingTime" name="bookingTime" type="time" required></div>
-          </div>
-          <div class="booking-field"><label for="bookingNotes"><span data-i18n="notesLabel">EXTRA NOTES</span> <span data-i18n="optionalLabel">(OPTIONAL)</span></label><textarea id="bookingNotes" name="bookingNotes" rows="4" maxlength="500" placeholder="Any extra details?" data-i18n-placeholder="notesPlaceholder"></textarea></div>
-          <p class="booking-error" id="bookingError" role="alert" aria-live="polite"></p>
-          <button class="booking-submit" type="submit"><span data-i18n="prepareRequest">PREVIEW APPOINTMENT REQUEST</span><span>↗</span></button>
-          <p class="booking-privacy-note" data-i18n="privacyNote">This page does not send or store your details. Review the appointment preview; online submission will be added later.</p>
-        </form>
-        <div class="booking-result" id="bookingResult" hidden aria-live="polite"><span class="result-mark">✓</span><h3 data-i18n="requestReady">APPOINTMENT PREVIEW</h3><p class="booking-summary" id="bookingSummary"></p><p data-i18n="requestReadyText">This is a preview only. Your appointment has not been submitted or confirmed.</p><a class="sent-button" href="thanks.html" data-i18n="finishPreview">FINISH PREVIEW →</a><button class="edit-request" id="editRequest" type="button" data-i18n="editDetails">EDIT MY DETAILS</button></div>
-      </div>
+
+    <section class="booking-hero">
+      <span class="booking-kicker" data-i18n="bookingKicker">THE NEXT STEP</span>
+
+      <h1 data-i18n-html="bookingTitle">
+        BOOK AN <em>APPOINTMENT.</em>
+      </h1>
+
+      <p data-i18n="bookingIntro">
+        Choose your service and preferred time. The salon will confirm appointment availability with you.
+      </p>
     </section>
+
+    <section class="booking-layout" aria-label="Appointment request form">
+
+      <aside class="booking-side-note">
+
+        <span class="booking-kicker" data-i18n="salonExperience">
+          THE ATELIER BARBER EXPERIENCE
+        </span>
+
+        <h2 data-i18n-html="bookingSideTitle">
+          YOUR LOOK.<br><em>YOUR MOMENT.</em>
+        </h2>
+
+        <p data-i18n="bookingSideText">
+          Share your preferred appointment details and the style you have in mind.
+        </p>
+
+        <div class="booking-side-line"></div>
+
+        <p class="booking-small-note" data-i18n="bookingConfirmNote">
+          Your appointment is confirmed only after the salon replies and confirms the date and time.
+        </p>
+
+      </aside>
+
+      <div class="booking-form-card">
+
+        <div class="booking-form-heading">
+          <span class="booking-kicker" data-i18n="appointmentDetails">
+            APPOINTMENT DETAILS
+          </span>
+
+          <h2 data-i18n="requestVisit">REQUEST AN APPOINTMENT</h2>
+        </div>
+
+        <form id="bookingForm" novalidate>
+
+          <div class="booking-field">
+            <label for="customerName" data-i18n="nameLabel">YOUR NAME</label>
+
+            <input
+              id="customerName"
+              name="customerName"
+              type="text"
+              maxlength="60"
+              placeholder="Enter your name"
+              autocomplete="name"
+              required
+              data-i18n-placeholder="namePlaceholder"
+            >
+          </div>
+
+          <div class="booking-field">
+            <label for="serviceChoice" data-i18n="serviceLabel">
+              CHOOSE A SERVICE
+            </label>
+
+            <select id="serviceChoice" name="serviceChoice" required>
+              <option value="" data-i18n="servicePlaceholder">Select a service</option>
+              <option value="Haircut" data-i18n="serviceHaircut">Haircut</option>
+              <option value="Haircut + Beard Trim" data-i18n="serviceBeard">Haircut + Beard Trim</option>
+              <option value="Haircut + Hair Design" data-i18n="serviceDesign">Haircut + Hair Design</option>
+              <option value="Consultation / Not sure yet" data-i18n="serviceConsult">Consultation / Not sure yet</option>
+            </select>
+          </div>
+
+          <div class="booking-field">
+            <label for="selectedStyle" data-i18n="styleLabel">
+              SELECTED HAIRSTYLE
+            </label>
+
+            <select id="selectedStyle" name="selectedStyle">
+              <option value="Not selected" data-i18n="styleNone">
+                Not selected — ask the barber
+              </option>
+
+              <option value="Curly Low Taper">Curly Low Taper</option>
+              <option value="Curly Taper Double Line">Curly Taper · Double Line</option>
+              <option value="Highlighted Curly Fade">Highlighted Curly Fade</option>
+              <option value="Curly Fade Back Design">Curly Fade · Back Design</option>
+
+              <option value="Another style / bring a reference" data-i18n="styleOther">
+                Another style / bring a reference
+              </option>
+            </select>
+
+            <small class="field-help" data-i18n="styleHelp">
+              The hairstyle you selected on the previous page will appear here automatically.
+            </small>
+          </div>
+
+          <div class="booking-fields-row">
+
+            <div class="booking-field">
+              <label for="bookingDate" data-i18n="dateLabel">
+                PREFERRED DATE
+              </label>
+
+              <input
+                id="bookingDate"
+                name="bookingDate"
+                type="date"
+                required
+              >
+            </div>
+
+            <div class="booking-field">
+              <label for="bookingTime" data-i18n="timeLabel">
+                PREFERRED TIME
+              </label>
+
+              <input
+                id="bookingTime"
+                name="bookingTime"
+                type="time"
+                required
+              >
+            </div>
+
+          </div>
+
+          <div class="booking-field">
+            <label for="bookingNotes">
+              <span data-i18n="notesLabel">EXTRA NOTES</span>
+              <span data-i18n="optionalLabel">(OPTIONAL)</span>
+            </label>
+
+            <textarea
+              id="bookingNotes"
+              name="bookingNotes"
+              rows="4"
+              maxlength="500"
+              placeholder="Any extra details?"
+              data-i18n-placeholder="notesPlaceholder"
+            ></textarea>
+          </div>
+
+          <p
+            class="booking-error"
+            id="bookingError"
+            role="alert"
+            aria-live="polite"
+          ></p>
+
+          <button class="booking-submit" type="submit">
+            <span data-i18n="prepareRequest">PREVIEW APPOINTMENT REQUEST</span>
+            <span>↗</span>
+          </button>
+
+          <p class="booking-privacy-note" data-i18n="privacyNote">
+            This page does not send or store your details. Review the appointment preview; online submission will be added later.
+          </p>
+
+        </form>
+
+        <div class="booking-result" id="bookingResult" hidden aria-live="polite">
+
+          <span class="result-mark">✓</span>
+
+          <h3 data-i18n="requestReady">APPOINTMENT PREVIEW</h3>
+
+          <p class="booking-summary" id="bookingSummary"></p>
+
+          <p data-i18n="requestReadyText">
+            This is a preview only. Your appointment has not been submitted or confirmed.
+          </p>
+
+          <a class="sent-button" href="thanks.html" data-i18n="finishPreview">
+            FINISH PREVIEW →
+          </a>
+
+          <button class="edit-request" id="editRequest" type="button" data-i18n="editDetails">
+            EDIT MY DETAILS
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
   </main>
-  <footer class="booking-footer"><a class="booking-brand" href="index.html"><span class="booking-monogram">AB</span><span class="booking-brand-name" data-brand>ATELIER<small>BARBER</small></span></a><p data-i18n="footerSlogan">STYLE. PRECISION. CONFIDENCE.</p><span>© 2026 <span data-i18n="brandShort">ATELIER BARBER</span></span></footer>
-  <script src="language.js"></script><script src="booking.js"></script>
+
+  <footer class="booking-footer">
+
+    <a class="booking-brand" href="index.html">
+      <span class="booking-monogram">AB</span>
+      <span class="booking-brand-name" data-brand>ATELIER<small>BARBER</small></span>
+    </a>
+
+    <p data-i18n="footerSlogan">STYLE. PRECISION. CONFIDENCE.</p>
+
+    <span>
+      © 2026 <span data-i18n="brandShort">ATELIER BARBER</span>
+    </span>
+
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="language.js"></script>
+  <script src="booking.js"></script>
+
 </body>
 </html>
+```
