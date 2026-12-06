@@ -150,3 +150,30 @@ body.booking-page {
     .thanks-card { padding: 45px 22px; }
     .thanks-signoff { letter-spacing: 1.5px; }
 }
+
+/* LANGUAGE SWITCHER + RTL SUPPORT */
+.booking-header { flex-wrap: wrap; }
+.booking-page .language-select { min-width: 105px; padding: 9px 25px 9px 9px; border: 1px solid rgba(214,180,90,.65); background: #090909; color: #f1eee7; font: 600 10px 'Montserrat',sans-serif; }
+.booking-page .language-select option { background: #111; color: #fff; }
+.booking-page .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+body.booking-page[data-language="ar"] { font-family: 'Cairo',sans-serif; }
+body.booking-page[data-language="ar"] .booking-brand-name,
+body.booking-page[data-language="ar"] .booking-hero h1,
+body.booking-page[data-language="ar"] .booking-side-note h2,
+body.booking-page[data-language="ar"] .booking-form-heading h2,
+body.booking-page[data-language="ar"] .thanks-card h1,
+body.booking-page[data-language="ar"] .booking-result h3 { font-family: 'Cairo',sans-serif; letter-spacing: 0; }
+body.booking-page[data-language="ar"] .booking-brand-name small { letter-spacing: 0; }
+body.booking-page[data-language="ar"] .booking-header,
+body.booking-page[data-language="ar"] .booking-footer { direction: rtl; }
+body.booking-page[data-language="ar"] .booking-hero,
+body.booking-page[data-language="ar"] .booking-side-note,
+body.booking-page[data-language="ar"] .booking-form-card,
+body.booking-page[data-language="ar"] .thanks-card { direction: rtl; text-align: right; }
+body.booking-page[data-language="ar"] .booking-field input,
+body.booking-page[data-language="ar"] .booking-field select,
+body.booking-page[data-language="ar"] .booking-field textarea { text-align: right; font-family: 'Cairo',sans-serif; }
+body.booking-page[data-language="ar"] .booking-submit,
+body.booking-page[data-language="ar"] .whatsapp-button { font-family: 'Cairo',sans-serif; letter-spacing: 0; }
+body.booking-page[data-language="ar"] .thanks-card,
+body.booking-page[data-language="ar"] .thanks-actions { text-align: center; }

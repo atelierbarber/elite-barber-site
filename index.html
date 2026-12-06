@@ -1,93 +1,56 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>ELITE BARBER | Your Style, Your Signature</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mobile Barber — professional haircuts at your home, work or chosen location.">
+  <meta name="theme-color" content="#080808">
+  <title>Mobile Barber | حلاق متنقل</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Cinzel:wght@500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <main class="welcome-screen">
+    <div class="background-photo" aria-hidden="true"></div>
+    <div class="dark-overlay" aria-hidden="true"></div>
 
-    <main class="welcome-screen">
+    <header class="welcome-header">
+      <a href="index.html" class="brand" aria-label="Mobile Barber home">
+        <span class="brand-icon">MB</span>
+        <span class="brand-name" data-brand>MOBILE<small>BARBER</small></span>
+      </a>
+      <div class="header-tools">
+        <span class="header-label" data-i18n="headerLabel">AT YOUR DOOR</span>
+        <label class="language-wrap">
+          <span class="sr-only" data-i18n="languageLabel">Language</span>
+          <select class="language-select" aria-label="Select language">
+            <option value="en">English</option>
+            <option value="ar">العربية</option>
+            <option value="fr">Français</option>
+          </select>
+        </label>
+      </div>
+    </header>
 
-        <!-- BACKGROUND PHOTO -->
-        <div class="background-photo"></div>
-        <div class="dark-overlay"></div>
+    <section class="welcome-content">
+      <div class="ornament"><span></span><i>✦</i><span></span></div>
+      <p class="welcome-subtitle" data-i18n="welcomeSubtitle">PROFESSIONAL GROOMING, WHERE YOU ARE</p>
+      <h1 data-i18n-html="homeTitle">MOBILE<br><span>BARBER</span></h1>
+      <p class="main-slogan" data-i18n="homeSlogan">YOUR STYLE. YOUR PLACE. YOUR TIME.</p>
+      <p class="welcome-description" data-i18n="homeDescription">Fresh cuts and modern styles, brought to the location that works for you.</p>
+      <div class="welcome-button-area">
+        <a href="styles.html" class="enter-button"><span data-i18n="discoverButton">DISCOVER YOUR STYLE</span><span class="arrow">→</span></a>
+      </div>
+      <p class="bottom-caption" data-i18n="homeBottom">AT HOME • AT WORK • ON YOUR SCHEDULE</p>
+    </section>
 
-        <!-- TOP LOGO -->
-        <header class="welcome-header">
-
-            <a href="index.html" class="brand">
-                <span class="brand-icon">EB</span>
-
-                <span class="brand-name">
-                    ELITE
-                    <small>BARBER</small>
-                </span>
-            </a>
-
-            <span class="header-label">PREMIUM GROOMING</span>
-
-        </header>
-
-        <!-- MAIN CONTENT -->
-        <section class="welcome-content">
-
-            <div class="ornament">
-                <span></span>
-                <i>✦</i>
-                <span></span>
-            </div>
-
-            <p class="welcome-subtitle">
-                WELCOME TO THE NEW GENERATION
-            </p>
-
-            <h1>
-                ELITE
-                <span>BARBER</span>
-            </h1>
-
-            <p class="main-slogan">
-                YOUR STYLE. YOUR SIGNATURE.
-            </p>
-
-            <p class="welcome-description">
-                Discover your look. Express your identity.
-                Make every haircut a statement.
-            </p>
-
-            <div class="welcome-button-area">
-
-                <a href="styles.html" class="enter-button">
-                    <span>DISCOVER YOUR STYLE</span>
-                    <span class="arrow">→</span>
-                </a>
-
-            </div>
-
-            <p class="bottom-caption">
-                MORE THAN A HAIRCUT — AN EXPERIENCE
-            </p>
-
-        </section>
-
-        <!-- FOOTER -->
-        <footer class="welcome-footer">
-            <span>ELITE BARBER © 2026</span>
-            <span>STYLE • CONFIDENCE • IDENTITY</span>
-        </footer>
-
-    </main>
-
+    <footer class="welcome-footer">
+      <span>© 2026 <span data-i18n="brandShort">MOBILE BARBER</span></span>
+      <span data-i18n="footerSlogan">STYLE THAT COMES TO YOU</span>
+    </footer>
+  </main>
+  <script src="language.js"></script>
 </body>
 </html>

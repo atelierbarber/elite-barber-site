@@ -1,134 +1,117 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore modern curly haircuts, tapers, fades and creative hair designs at ELITE BARBER.">
-    <title>Hairstyle Collection | ELITE BARBER</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="gallery.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse real haircut inspiration and book a mobile barber visit.">
+  <title>Hairstyle Collection | Mobile Barber</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Cinzel:wght@500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="gallery.css">
 </head>
 <body class="gallery-page">
+  <header class="gallery-header">
+    <a class="gallery-brand" href="index.html" aria-label="Mobile Barber home">
+      <span class="gallery-monogram">MB</span>
+      <span class="gallery-brand-name" data-brand>MOBILE<small>BARBER</small></span>
+    </a>
+    <nav class="gallery-nav" aria-label="Main navigation">
+      <a href="index.html" data-i18n="navHome">HOME</a>
+      <a href="#collection" data-i18n="navCollection">COLLECTION</a>
+      <a href="#more-styles" data-i18n="navMore">MORE STYLES</a>
+    </nav>
+    <div class="gallery-header-tools">
+      <label class="language-wrap"><span class="sr-only" data-i18n="languageLabel">Language</span>
+        <select class="language-select" aria-label="Select language"><option value="en">English</option><option value="ar">العربية</option><option value="fr">Français</option></select>
+      </label>
+      <a class="gallery-nav-cta" href="booking.html" data-i18n="bookVisit">BOOK A VISIT <span>↗</span></a>
+    </div>
+  </header>
 
-    <header class="gallery-header">
-        <a class="gallery-brand" href="index.html" aria-label="ELITE BARBER home">
-            <span class="gallery-monogram">EB</span>
-            <span class="gallery-brand-name">ELITE<small>BARBER</small></span>
-        </a>
-        <nav class="gallery-nav" aria-label="Main navigation">
-            <a href="index.html">HOME</a>
-            <a href="#collection">COLLECTION</a>
-            <a href="#more-styles">MORE STYLES</a>
-        </nav>
-        <a class="gallery-nav-cta" href="#collection">FIND YOUR STYLE <span>↗</span></a>
-    </header>
+  <main>
+    <section class="gallery-hero">
+      <div class="gallery-hero-photo" aria-hidden="true"></div>
+      <div class="gallery-hero-shade" aria-hidden="true"></div>
+      <div class="gallery-hero-content">
+        <span class="gallery-kicker"><i></i><span data-i18n="galleryKicker">THE MOBILE BARBER STYLE EDIT</span></span>
+        <h1 data-i18n-html="galleryTitle">FIND YOUR<br><em>OWN LOOK.</em></h1>
+        <p data-i18n-html="galleryIntro">Fresh curls. Clean tapers. Creative details.<br>Choose the style that speaks for you.</p>
+        <a href="#collection" class="gallery-primary-btn"><span data-i18n="exploreStyles">EXPLORE THE STYLES</span><span>↓</span></a>
+      </div>
+      <div class="gallery-hero-index"><span>01</span> / <span data-i18n="styleCollection">STYLE COLLECTION</span></div>
+    </section>
 
-    <main>
-        <section class="gallery-hero">
-            <div class="gallery-hero-photo" aria-hidden="true"></div>
-            <div class="gallery-hero-shade" aria-hidden="true"></div>
-            <div class="gallery-hero-content">
-                <span class="gallery-kicker"><i></i> THE ELITE STYLE EDIT</span>
-                <h1>FIND YOUR<br><em>OWN LOOK.</em></h1>
-                <p>Fresh curls. Clean tapers. Creative details.<br>Choose the style that speaks for you.</p>
-                <a href="#collection" class="gallery-primary-btn">EXPLORE THE STYLES <span>↓</span></a>
-            </div>
-            <div class="gallery-hero-index"><span>01</span> / STYLE COLLECTION</div>
-        </section>
+    <section class="gallery-collection" id="collection">
+      <div class="gallery-section-heading">
+        <div>
+          <span class="gallery-kicker"><i></i><span data-i18n="handpicked">HANDPICKED INSPIRATION</span></span>
+          <h2 data-i18n-html="collectionTitle">THE CURL <em>COLLECTION</em></h2>
+        </div>
+        <p data-i18n="collectionIntro">Real haircut inspiration, selected to help you explain the look you want to your barber.</p>
+      </div>
 
-        <section class="gallery-collection" id="collection">
-            <div class="gallery-section-heading">
-                <div>
-                    <span class="gallery-kicker"><i></i> HANDPICKED INSPIRATION</span>
-                    <h2>THE CURL <em>COLLECTION</em></h2>
-                </div>
-                <p>Real haircut inspiration, selected to help you explain the look you want to your barber.</p>
-            </div>
+      <div class="gallery-filters" aria-label="Filter hairstyles">
+        <button class="style-filter active" type="button" data-filter="all" data-i18n="filterAll">ALL LOOKS</button>
+        <button class="style-filter" type="button" data-filter="curly" data-i18n="filterCurly">CURLY</button>
+        <button class="style-filter" type="button" data-filter="fade" data-i18n="filterFade">FADE & TAPER</button>
+        <button class="style-filter" type="button" data-filter="design" data-i18n="filterDesign">HAIR DESIGN</button>
+      </div>
 
-            <div class="gallery-filters" aria-label="Filter hairstyles">
-                <button class="style-filter active" type="button" data-filter="all">ALL LOOKS</button>
-                <button class="style-filter" type="button" data-filter="curly">CURLY</button>
-                <button class="style-filter" type="button" data-filter="fade">FADE & TAPER</button>
-                <button class="style-filter" type="button" data-filter="design">HAIR DESIGN</button>
-            </div>
+      <div class="gallery-grid">
+        <article class="hairstyle-card gallery-card" data-category="curly">
+          <a class="gallery-photo-link" href="booking.html?style=Curly%20Low%20Taper" aria-label="Choose Curly Low Taper">
+            <img src="curly-low-taper.webp" alt="Curly top with a clean low taper fade, viewed from the back" loading="lazy">
+            <span class="gallery-photo-number">01</span><span class="gallery-photo-action" data-i18n="viewStyle">VIEW STYLE ↗</span>
+          </a>
+          <div class="gallery-card-info"><div><span class="gallery-card-tag" data-i18n="tagCurly">CURLY TEXTURE</span><h3 data-i18n="style1">Curly Low Taper</h3></div><a class="choose-style" href="booking.html?style=Curly%20Low%20Taper" aria-label="Choose Curly Low Taper">↗</a></div>
+          <p class="gallery-card-description" data-i18n="desc1">Defined curls on top with a soft, clean taper around the sides and back.</p>
+        </article>
 
-            <div class="gallery-grid">
-                <article class="hairstyle-card gallery-card" data-category="curly">
-                    <a class="gallery-photo-link" href="booking.html?style=Curly%20Low%20Taper" aria-label="Choose Curly Low Taper">
-                        <img src="curly-low-taper.webp" alt="Curly top with a clean low taper fade, viewed from the back" loading="lazy">
-                        <span class="gallery-photo-number">01</span>
-                        <span class="gallery-photo-action">VIEW STYLE ↗</span>
-                    </a>
-                    <div class="gallery-card-info">
-                        <div><span class="gallery-card-tag">CURLY TEXTURE</span><h3>Curly Low Taper</h3></div>
-                        <a class="choose-style" href="booking.html?style=Curly%20Low%20Taper" aria-label="Choose Curly Low Taper">↗</a>
-                    </div>
-                    <p class="gallery-card-description">Defined curls on top with a soft, clean taper around the sides and back.</p>
-                </article>
+        <article class="hairstyle-card gallery-card" data-category="design">
+          <a class="gallery-photo-link" href="booking.html?style=Curly%20Taper%20Double%20Line" aria-label="Choose Curly Taper with Double Line">
+            <img src="curly-double-line-taper.webp" alt="Curly hairstyle with a taper and two shaved design lines at the back" loading="lazy">
+            <span class="gallery-photo-number">02</span><span class="gallery-photo-action" data-i18n="viewStyle">VIEW STYLE ↗</span>
+          </a>
+          <div class="gallery-card-info"><div><span class="gallery-card-tag" data-i18n="tagDesign">CREATIVE DETAIL</span><h3 data-i18n="style2">Curly Taper · Double Line</h3></div><a class="choose-style" href="booking.html?style=Curly%20Taper%20Double%20Line" aria-label="Choose Curly Taper Double Line">↗</a></div>
+          <p class="gallery-card-description" data-i18n="desc2">A full curly top finished with a neat taper and a subtle double-line detail.</p>
+        </article>
 
-                <article class="hairstyle-card gallery-card" data-category="design">
-                    <a class="gallery-photo-link" href="booking.html?style=Curly%20Taper%20Double%20Line" aria-label="Choose Curly Taper with Double Line">
-                        <img src="curly-double-line-taper.webp" alt="Curly hairstyle with a taper and two shaved design lines at the back" loading="lazy">
-                        <span class="gallery-photo-number">02</span>
-                        <span class="gallery-photo-action">VIEW STYLE ↗</span>
-                    </a>
-                    <div class="gallery-card-info">
-                        <div><span class="gallery-card-tag">CREATIVE DETAIL</span><h3>Curly Taper · Double Line</h3></div>
-                        <a class="choose-style" href="booking.html?style=Curly%20Taper%20Double%20Line" aria-label="Choose Curly Taper Double Line">↗</a>
-                    </div>
-                    <p class="gallery-card-description">A full curly top finished with a neat taper and a subtle double-line detail.</p>
-                </article>
+        <article class="hairstyle-card gallery-card" data-category="fade">
+          <a class="gallery-photo-link" href="booking.html?style=Highlighted%20Curly%20Fade" aria-label="Choose Highlighted Curly Fade">
+            <img src="highlighted-curly-fade.webp" alt="Highlighted curly top with a clean fade and shaved side detail" loading="lazy">
+            <span class="gallery-photo-number">03</span><span class="gallery-photo-action" data-i18n="viewStyle">VIEW STYLE ↗</span>
+          </a>
+          <div class="gallery-card-info"><div><span class="gallery-card-tag" data-i18n="tagFade">CURLY FADE</span><h3 data-i18n="style3">Highlighted Curly Fade</h3></div><a class="choose-style" href="booking.html?style=Highlighted%20Curly%20Fade" aria-label="Choose Highlighted Curly Fade">↗</a></div>
+          <p class="gallery-card-description" data-i18n="desc3">Statement curls with lighter accents, a fade and a sharp side detail.</p>
+        </article>
 
-                <article class="hairstyle-card gallery-card" data-category="fade">
-                    <a class="gallery-photo-link" href="booking.html?style=Highlighted%20Curly%20Fade" aria-label="Choose Highlighted Curly Fade">
-                        <img src="highlighted-curly-fade.webp" alt="Highlighted curly top with a clean fade and shaved side detail" loading="lazy">
-                        <span class="gallery-photo-number">03</span>
-                        <span class="gallery-photo-action">VIEW STYLE ↗</span>
-                    </a>
-                    <div class="gallery-card-info">
-                        <div><span class="gallery-card-tag">CURLY FADE</span><h3>Highlighted Curly Fade</h3></div>
-                        <a class="choose-style" href="booking.html?style=Highlighted%20Curly%20Fade" aria-label="Choose Highlighted Curly Fade">↗</a>
-                    </div>
-                    <p class="gallery-card-description">Statement curls with lighter accents, a fade and a sharp side detail.</p>
-                </article>
+        <article class="hairstyle-card gallery-card" data-category="design">
+          <a class="gallery-photo-link" href="booking.html?style=Curly%20Fade%20Back%20Design" aria-label="Choose Curly Fade with Back Design">
+            <img src="curly-back-design.webp" alt="Curly top, tapered back and curved shaved hair design" loading="lazy">
+            <span class="gallery-photo-number">04</span><span class="gallery-photo-action" data-i18n="viewStyle">VIEW STYLE ↗</span>
+          </a>
+          <div class="gallery-card-info"><div><span class="gallery-card-tag" data-i18n="tagCustom">CUSTOM DESIGN</span><h3 data-i18n="style4">Curly Fade · Back Design</h3></div><a class="choose-style" href="booking.html?style=Curly%20Fade%20Back%20Design" aria-label="Choose Curly Fade Back Design">↗</a></div>
+          <p class="gallery-card-description" data-i18n="desc4">Natural curls paired with a tapered back and a creative curved design.</p>
+        </article>
+      </div>
+    </section>
 
-                <article class="hairstyle-card gallery-card" data-category="design">
-                    <a class="gallery-photo-link" href="booking.html?style=Curly%20Fade%20Back%20Design" aria-label="Choose Curly Fade with Back Design">
-                        <img src="curly-back-design.webp" alt="Curly top, tapered back and curved shaved hair design" loading="lazy">
-                        <span class="gallery-photo-number">04</span>
-                        <span class="gallery-photo-action">VIEW STYLE ↗</span>
-                    </a>
-                    <div class="gallery-card-info">
-                        <div><span class="gallery-card-tag">CUSTOM DESIGN</span><h3>Curly Fade · Back Design</h3></div>
-                        <a class="choose-style" href="booking.html?style=Curly%20Fade%20Back%20Design" aria-label="Choose Curly Fade Back Design">↗</a>
-                    </div>
-                    <p class="gallery-card-description">Natural curls paired with a tapered back and a creative curved design.</p>
-                </article>
-            </div>
-        </section>
+    <section class="gallery-more" id="more-styles">
+      <span class="gallery-kicker"><i></i><span data-i18n="moreKicker">YOUR STYLE DOESN'T STOP HERE</span></span>
+      <h2 data-i18n-html="moreTitle">THESE ARE JUST A <em>FEW IDEAS.</em></h2>
+      <p data-i18n="moreText">There are many more styles beyond this collection. Ask your mobile barber for more inspiration, bring a reference photo, or let us help you find a look that suits what you have in mind.</p>
+      <a href="booking.html" class="gallery-primary-btn"><span data-i18n="findLook">LET'S FIND YOUR LOOK</span><span>↗</span></a>
+    </section>
+  </main>
 
-        <section class="gallery-more" id="more-styles">
-            <span class="gallery-kicker"><i></i> YOUR STYLE DOESN'T STOP HERE</span>
-            <h2>THESE ARE JUST A <em>FEW IDEAS.</em></h2>
-            <p>There are many more styles beyond this collection. Ask our barber for more inspiration, bring a reference photo, or let us help you find a look that suits what you have in mind.</p>
-            <a href="booking.html" class="gallery-primary-btn">LET'S FIND YOUR LOOK <span>↗</span></a>
-        </section>
-    </main>
-
-    <footer class="gallery-footer">
-        <a class="gallery-brand" href="index.html">
-            <span class="gallery-monogram">EB</span>
-            <span class="gallery-brand-name">ELITE<small>BARBER</small></span>
-        </a>
-        <p>YOUR STYLE. YOUR SIGNATURE.</p>
-        <span>© 2026 ELITE BARBER</span>
-    </footer>
-
-    <script src="script.js"></script>
+  <footer class="gallery-footer">
+    <a class="gallery-brand" href="index.html"><span class="gallery-monogram">MB</span><span class="gallery-brand-name" data-brand>MOBILE<small>BARBER</small></span></a>
+    <p data-i18n="footerSlogan">STYLE THAT COMES TO YOU</p>
+    <span>© 2026 <span data-i18n="brandShort">MOBILE BARBER</span></span>
+  </footer>
+  <script src="script.js"></script>
+  <script src="language.js"></script>
 </body>
 </html>

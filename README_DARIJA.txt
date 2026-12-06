@@ -1,20 +1,31 @@
-ELITE BARBER - PAGE 02
+MOBILE BARBER - VERSION MULTILINGUE
 
-باش تركب الصفحة الجديدة:
-1) حلّ مجلد المشروع MyFirstWebsite.
-2) فك الضغط على ELITE_BARBER_PAGE2.zip داخل نفس المجلد.
-3) وافق على استبدال styles.html القديم بالنسخة الجديدة.
-4) تأكد أن gallery.css موجود حدّ index.html وstyle.css وscript.js.
-5) تأكد أن مجلد images فيه الصور الأربعة بالأسماء التالية:
-   - curly-low-taper.webp
-   - curly-double-line-taper.webp
-   - highlighted-curly-fade.webp
-   - curly-back-design.webp
-6) خلي index.html كما هو. الرابط styles.html غادي يبقى خدام.
-7) حلّ index.html فـ Chrome، دير Ctrl+R، واضغط DISCOVER YOUR STYLE.
+Cette version remplace les pages actuelles par une version disponible en :
+- English
+- العربية
+- Français
 
-ملاحظة:
-- هاد النسخة كتستعمل الصور اللي صيفطتي فالمحادثة، مخزنين محلياً فمجلد images.
-- أزرار اختيار التسريحة كتمشي إلى booking.html?style=...؛ خاص نصاوبو booking.html فالمرحلة الجاية.
-- تأكد من حقوق استعمال صور Pinterest قبل نشر الموقع للعموم أو استعمالها تجارياً.
-- صفحة التسريحات كتستعمل script.js الموجود عندك، وبالخصوص نظام الفلاتر الموجود فيه.
+Nom affiché : MOBILE BARBER / حلاق متنقل / BARBIER À DOMICILE
+
+FICHIERS À COPIER DANS MyFirstWebsite :
+- index.html
+- styles.html
+- booking.html
+- thanks.html
+- style.css
+- gallery.css
+- booking.css
+- script.js
+- booking.js
+- language.js (nouveau fichier)
+- les 4 images .webp
+
+Important :
+1. Copier tous les fichiers ci-dessus directement dans le dossier principal MyFirstWebsite.
+2. Garder les 4 images .webp au même niveau que index.html (pas dans un sous-dossier images).
+3. Garder également le fichier Google Search Console google4e3b978696ce3e0b.html déjà présent dans le projet; il n'est pas remplacé par cette archive.
+4. Garder .nojekyll si ce fichier existe déjà.
+5. Le numéro WhatsApp du salon est configuré au format international : 212713838977 (à partir du numéro local 0713838977).
+6. Après test local, téléverser les fichiers mis à jour sur GitHub et faire Commit changes.
+
+Le sélecteur de langue conserve le choix entre les pages. La langue par défaut est English.

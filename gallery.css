@@ -131,3 +131,32 @@
 @media (prefers-reduced-motion: reduce) {
     .gallery-page *, .gallery-page *::before, .gallery-page *::after { transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+
+/* LANGUAGE SWITCHER + RTL SUPPORT */
+.gallery-header-tools { display: flex; align-items: center; gap: 15px; }
+.gallery-page .language-select { min-width: 105px; padding: 9px 25px 9px 9px; border: 1px solid rgba(214,180,90,.65); background: #090909; color: #f1eee7; font: 600 10px 'Montserrat',sans-serif; }
+.gallery-page .language-select option { background: #111; color: #fff; }
+.gallery-page .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+body.gallery-page[data-language="ar"] { font-family: 'Cairo',sans-serif; }
+body.gallery-page[data-language="ar"] .gallery-brand-name,
+body.gallery-page[data-language="ar"] .gallery-hero h1,
+body.gallery-page[data-language="ar"] .gallery-section-heading h2,
+body.gallery-page[data-language="ar"] .gallery-card-info h3,
+body.gallery-page[data-language="ar"] .gallery-more h2 { font-family: 'Cairo',sans-serif; letter-spacing: 0; }
+body.gallery-page[data-language="ar"] .gallery-brand-name small { letter-spacing: 0; }
+body.gallery-page[data-language="ar"] .gallery-header,
+body.gallery-page[data-language="ar"] .gallery-nav,
+body.gallery-page[data-language="ar"] .gallery-section-heading,
+body.gallery-page[data-language="ar"] .gallery-card-info,
+body.gallery-page[data-language="ar"] .gallery-footer { direction: rtl; }
+body.gallery-page[data-language="ar"] .gallery-hero-content { text-align: right; }
+body.gallery-page[data-language="ar"] .gallery-hero-index { right: auto; left: 6.5%; }
+body.gallery-page[data-language="ar"] .gallery-photo-number { left: auto; right: 15px; }
+body.gallery-page[data-language="ar"] .gallery-card-info .choose-style { transform: scaleX(-1); }
+body.gallery-page[data-language="ar"] .gallery-more { direction: rtl; }
+body.gallery-page[data-language="ar"] .gallery-kicker,
+body.gallery-page[data-language="ar"] .gallery-nav a,
+body.gallery-page[data-language="ar"] .gallery-nav-cta,
+body.gallery-page[data-language="ar"] .gallery-filters .style-filter,
+body.gallery-page[data-language="ar"] .gallery-primary-btn { letter-spacing: 0; font-family: 'Cairo',sans-serif; }
+@media (max-width: 760px) { .gallery-header-tools { gap: 8px; } }
